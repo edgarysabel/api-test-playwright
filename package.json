@@ -1,0 +1,36 @@
+{
+  "name": "api-test-playwright",
+  "version": "1.0.0",
+  "description": "ChatBet API Automated Testing Framework with Cypress and Mochawesome",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:simple-bet": "cypress run --spec 'cypress/e2e/TS01-simple-bet.cy.js'",
+    "test:combo-bet": "cypress run --spec 'cypress/e2e/TS02-combo-bet.cy.js'",
+    "test:errors": "cypress run --spec 'cypress/e2e/TS03-error-validation.cy.js'",
+    "open": "cypress open",
+    "clean:reports": "rm -rf cypress/reports cypress/screenshots && mkdir -p cypress/reports",
+    "report": "open cypress/reports/index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/edgarysabel/api-test-playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/edgarysabel/api-test-playwright/issues"
+  },
+  "homepage": "https://github.com/edgarysabel/api-test-playwright#readme",
+  "devDependencies": {
+    "cypress": "^15.7.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "cypress-plugin-api": "^2.11.2",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.0",
+    "mochawesome-report-generator": "^6.3.2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "selections": [
+    {
+      "sport_id": 1,
+      "market": "1X2"
+    },
+    {
+      "sport_id": 1,
+      "market": "Over/Under"
+    },
+    {
+      "sport_id": 2,
+      "market": "Spread"
+    }
+  ],
+  "stake": 0.30
+}

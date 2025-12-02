@@ -1,0 +1,6 @@
+{
+  "invalid_stakes": [-10, 0, 999999],
+  "invalid_fixture_ids": [0, -1, 999999],
+  "invalid_market_types": ["INVALID_MARKET", "", "12345"],
+  "insufficient_balance_multiplier": 1000
+}
